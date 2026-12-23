@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/novaforcoding67/FIRST-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/novaforcoding67/FIRST-/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/novaforcoding67/FIRST-/tree/master/0018-4sum) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/novaforcoding67/FIRST-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/novaforcoding67/FIRST-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/novaforcoding67/FIRST-/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/novaforcoding67/FIRST-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/novaforcoding67/FIRST-/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/novaforcoding67/FIRST-/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/novaforcoding67/FIRST-/tree/master/0013-roman-to-integer) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/novaforcoding67/FIRST-/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Recursion
 |  |
 | ------- |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/novaforcoding67/FIRST-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1441-build-an-array-with-stack-operations](https://github.com/novaforcoding67/FIRST-/tree/master/1441-build-an-array-with-stack-operations) |
 ## Simulation
 |  |
