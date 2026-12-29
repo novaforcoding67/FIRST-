@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/novaforcoding67/FIRST-/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/novaforcoding67/FIRST-/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/novaforcoding67/FIRST-/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/novaforcoding67/FIRST-/tree/master/0027-remove-element) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/novaforcoding67/FIRST-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/novaforcoding67/FIRST-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0636-exclusive-time-of-functions](https://github.com/novaforcoding67/FIRST-/tree/master/0636-exclusive-time-of-functions) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/novaforcoding67/FIRST-/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/novaforcoding67/FIRST-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/novaforcoding67/FIRST-/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/novaforcoding67/FIRST-/tree/master/0027-remove-element) |
 ## Dynamic Programming
 |  |
 | ------- |
